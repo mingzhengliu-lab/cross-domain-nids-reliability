@@ -1,0 +1,8 @@
+# Preserve exact line endings and binary formats across platforms
+* -text
+*.npy binary
+*.npz binary
+*.pdf binary
+*.png binary
+*.jpeg binary
+*.svg -text

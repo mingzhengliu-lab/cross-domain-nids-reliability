@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this code or experimental archive, please cite our work as below."
+type: software
+title: "From Ranking Collapse to Threshold-Transfer Bottlenecks: Evaluating Cross-Domain Reliability in Network Intrusion Detection"
+authors:
+  - family-names: Liu
+    given-names: MingZheng
+  - family-names: Fu
+    given-names: Yiyang
+  - family-names: Kumari
+    given-names: Saru
+  - family-names: Chen
+    given-names: Chien-Ming
+repository-code: "https://github.com/mingzhengliu-lab/cross-domain-nids-reliability"
+url: "https://github.com/mingzhengliu-lab/cross-domain-nids-reliability"
+license: MIT
