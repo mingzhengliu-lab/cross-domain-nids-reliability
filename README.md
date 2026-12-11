@@ -1,5 +1,4 @@
-# From Ranking Collapse to Threshold-Transfer Bottlenecks: Evaluating Cross-Domain Reliability in Network Intrusion Detection
-
+# Discrimination Recovery and Threshold Reliability in Cross-Domain Network Intrusion Detection
 Code, fixed split/calibration indices, and archived experimental records for:
 
 > **From Ranking Collapse to Threshold-Transfer Bottlenecks: Evaluating Cross-Domain Reliability in Network Intrusion Detection**  
